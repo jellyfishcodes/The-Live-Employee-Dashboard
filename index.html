@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Directory | Harbor Collective</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+    <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+    <link rel="shortcut icon" href="favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Harbor Collective" />
+    <link rel="manifest" href="favicon/site.webmanifest" />
+
+</head>
+<body>
+
+    <main class="dashboard-container">
+        
+        <header class="dashboard-header">
+            <div class="brand-identity">
+                <div class="brand-mark">
+                    <img src="favicon/favicon-96x96.png" alt="">
+                </div>
+                <div>Harbor Collective</div>
+            </div>
+            <h1 class="header-title">Team Directory</h1>
+            <p class="header-subtitle">Find teammates, departments, and contact information.</p>
+        </header>
+
+        <section class="search-section">
+            <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="search-bar" placeholder="Search employees by name...">
+        </section>
+
+        <div class="loading-container">
+            <div id="loading-spinner"></div>
+            Syncing directory...
+        </div>
+
+        <div id="profile-grid">
+            
+        </div>
+        
+    </main>
+
+</body>
+</html>
